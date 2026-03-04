@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation Agency | Smart Workflows for SMBs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background: #0a0a0a; }
+        .gradient-text {
+            background: linear-gradient(135deg, #f97316, #dc2626);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-white">
+    <!-- Nav -->
+    <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-xl z-50 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-orange-500 to-red-500 rounded-xl flex items-center justify-center">
+                    <i data-lucide="bot" class="w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-xl">AutoAI Agency</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#services" class="text-gray-400 hover:text-white transition">Services</a>
+                <a href="#agents" class="text-gray-400 hover:text-white transition">AI Agents</a>
+                <a href="#pricing" class="text-gray-400 hover:text-white transition">Pricing</a>
+                <a href="#contact" class="bg-gradient-to-r from-orange-500 to-red-500 px-5 py-2 rounded-xl font-semibold">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 bg-orange-500/10 border border-orange-500/20 px-4 py-2 rounded-full mb-8">
+                <span class="w-2 h-2 bg-orange-500 rounded-full animate-pulse"></span>
+                <span class="text-orange-400 text-sm">Now serving UK businesses</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Never Miss Another<br>
+                <span class="gradient-text">Customer Call</span>
+            </h1>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+                AI receptionists & automation for plumbers, dentists, salons & local businesses. 
+                Replace £3k/month admin work with a £400/month AI.
+            </p>
+            <div class="flex items-center justify-center gap-4">
+                <a href="#contact" class="bg-gradient-to-r from-orange-500 to-red-500 px-8 py-4 rounded-xl font-bold text-lg">
+                    Book Free Demo
+                </a>
+                <a href="#agents" class="border border-white/20 px-8 py-4 rounded-xl font-semibold hover:bg-white/5">
+                    View AI Agents
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-12 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="text-4xl font-bold text-orange-500">200+</div>
+                <div class="text-gray-400">Businesses Served</div>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl font-bold text-orange-500">10k+</div>
+                <div class="text-gray-400">Leads Captured</div>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl font-bold text-orange-500">50%</div>
+                <div class="text-gray-400">Time Saved</div>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl font-bold text-orange-500">99%</div>
+                <div class="text-gray-400">Uptime</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-4 text-center">Our Services</h2>
+            <p class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">Complete AI automation solutions for local businesses</p>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl hover:border-orange-500/50 transition group">
+                    <div class="w-14 h-14 bg-orange-500/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <i data-lucide="phone-call" class="w-7 h-7 text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">AI Receptionist</h3>
+                    <p class="text-gray-400 mb-4">24/7 call answering, appointment booking, and customer qualification.</p>
+                    <div class="text-orange-500 font-bold">From £399/mo</div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl hover:border-orange-500/50 transition group">
+                    <div class="w-14 h-14 bg-blue-500/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <i data-lucide="zap" class="w-7 h-7 text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Workflow Automation</h3>
+                    <p class="text-gray-400 mb-4">Connect your tools and automate repetitive tasks across Gmail, CRM, Slack.</p>
+                    <div class="text-orange-500 font-bold">From £299/mo</div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl hover:border-orange-500/50 transition group">
+                    <div class="w-14 h-14 bg-green-500/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <i data-lucide="message-square" class="w-7 h-7 text-green-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">AI Support Agent</h3>
+                    <p class="text-gray-400 mb-4">Instant customer support via chat, email, SMS. Answers FAQs automatically.</p>
+                    <div class="text-orange-500 font-bold">From £349/mo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Agents -->
+    <section id="agents" class="py-20 px-6 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-4 text-center">AI Agents</h2>
+            <p class="text-gray-400 text-center mb-12">Industry-specific AI agents ready to deploy</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Plumber -->
+                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl flex items-center gap-4 hover:border-orange-500/30 transition">
+                    <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center">
+                        <i data-lucide="wrench" class="w-6 h-6 text-blue-500"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Plumber AI</h4>
+                        <p class="text-gray-400 text-sm">Call answering, quotes, booking</p>
+                    </div>
+                    <span class="text-orange-500 font-bold">£399/mo</span>
+                </div>
+                
+                <!-- Electrician -->
+                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl flex items-center gap-4 hover:border-orange-500/30 transition">
+                    <div class="w-12 h-12 bg-yellow-500/20 rounded-lg flex items-center justify-center">
+                        <i data-lucide="zap" class="w-6 h-6 text-yellow-500"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Electrician AI</h4>
+                        <p class="text-gray-400 text-sm">24/7 call handling, scheduling</p>
+                    </div>
+                    <span class="text-orange-500 font-bold">£399/mo</span>
+                </div>
+                
+                <!-- Dentist -->
+                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl flex items-center gap-4 hover:border-orange-500/30 transition">
+                    <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center">
+                        <i data-lucide="heart-pulse" class="w-6 h-6 text-green-500"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Dental AI</h4>
+                        <p class="text-gray-400 text-sm">Appointments, insurance, reminders</p>
+                    </div>
+                    <span class="text-orange-500 font-bold">£449/mo</span>
+                </div>
+                
+                <!-- Salon -->
+                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl flex items-center gap-4 hover:border-orange-500/30 transition">
+                    <div class="w-12 h-12 bg-pink-500/20 rounded-lg flex items-center justify-center">
+                        <i data-lucide="scissors" class="w-6 h-6 text-pink-500"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Salon AI</h4>
+                        <p class="text-gray-400 text-sm">Booking, stylists, reminders</p>
+                    </div>
+                    <span class="text-orange-500 font-bold">£349/mo</span>
+                </div>
+                
+                <!-- HVAC -->
+                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl flex items-center gap-4 hover:border-orange-500/30 transition">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center">
+                        <i data-lucide="thermometer" class="w-6 h-6 text-purple-500"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">HVAC AI</h4>
+                        <p class="text-gray-400 text-sm">Service calls, emergencies, booking</p>
+                    </div>
+                    <span class="text-orange-500 font-bold">£449/mo</span>
+                </div>
+                
+                <!-- Real Estate -->
+                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl flex items-center gap-4 hover:border-orange-500/30 transition">
+                    <div class="w-12 h-12 bg-cyan-500/20 rounded-lg flex items-center justify-center">
+                        <i data-lucide="home" class="w-6 h-6 text-cyan-500"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Real Estate AI</h4>
+                        <p class="text-gray-400 text-sm">Lead qualification, viewings</p>
+                    </div>
+                    <span class="text-orange-500 font-bold">£499/mo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">How It Works</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-orange-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-orange-500">1</span>
+                    </div>
+                    <h4 class="font-bold mb-2">Choose Agent</h4>
+                    <p class="text-gray-400 text-sm">Pick your industry or custom build</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-orange-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-orange-500">2</span>
+                    </div>
+                    <h4 class="font-bold mb-2">We Connect</h4>
+                    <p class="text-gray-400 text-sm">Link your calendar, CRM, tools</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-orange-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-orange-500">3</span>
+                    </div>
+                    <h4 class="font-bold mb-2">AI Goes Live</h4>
+                    <p class="text-gray-400 text-sm">Agent starts handling inquiries</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-orange-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-orange-500">4</span>
+                    </div>
+                    <h4 class="font-bold mb-2">You Save £££</h4>
+                    <p class="text-gray-400 text-sm">Cut admin costs by 80%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-20 px-6 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-4 text-center">Simple Pricing</h2>
+            <p class="text-gray-400 text-center mb-12">No hidden fees. Cancel anytime.</p>
+            
+            <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl">
+                    <h3 class="text-xl font-bold mb-2">Starter</h3>
+                    <div class="text-4xl font-bold mb-4">£299<span class="text-gray-400 text-lg">/mo</span></div>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li>✓ AI Receptionist</li>
+                        <li>✓ 100 calls/mo</li>
+                        <li>✓ Calendar integration</li>
+                        <li>✓ Email support</li>
+                    </ul>
+                    <button class="w-full border border-white/20 py-3 rounded-xl font-semibold hover:bg-white/5">Get Started</button>
+                </div>
+                
+                <div class="bg-gray-900 border-2 border-orange-500 p-8 rounded-2xl relative">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-orange-500 px-4 py-1 rounded-full text-sm font-bold">POPULAR</div>
+                    <h3 class="text-xl font-bold mb-2">Growth</h3>
+                    <div class="text-4xl font-bold mb-4">£499<span class="text-gray-400 text-lg">/mo</span></div>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li>✓ AI Receptionist + Support</li>
+                        <li>✓ 500 calls/mo</li>
+                        <li>✓ CRM integration</li>
+                        <li>✓ SMS notifications</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <button class="w-full bg-gradient-to-r from-orange-500 to-red-500 py-3 rounded-xl font-semibold">Get Started</button>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl">
+                    <h3 class="text-xl font-bold mb-2">Enterprise</h3>
+                    <div class="text-4xl font-bold mb-4">£999<span class="text-gray-400 text-lg">/mo</span></div>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li>✓ Unlimited calls</li>
+                        <li>✓ Custom workflows</li>
+                        <li>✓ Multiple agents</li>
+                        <li>✓ Dedicated support</li>
+                        <li>✓ White-label</li>
+                    </ul>
+                    <button class="w-full border border-white/20 py-3 rounded-xl font-semibold hover:bg-white/5">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl font-bold mb-4 text-center">Get Started</h2>
+            <p class="text-gray-400 text-center mb-8">Book a free demo and see how AI can transform your business.</p>
+            
+            <form class="bg-gray-900 border border-gray-800 p-8 rounded-2xl">
+                <div class="grid md:grid-cols-2 gap-4 mb-4">
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Name</label>
+                        <input type="text" class="w-full bg-black border border-gray-800 rounded-xl px-4 py-3 focus:border-orange-500 outline-none" placeholder="Your name">
+                    </div>
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Business</label>
+                        <input type="text" class="w-full bg-black border border-gray-800 rounded-xl px-4 py-3 focus:border-orange-500 outline-none" placeholder="Business name">
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm text-gray-400 mb-2">Email</label>
+                    <input type="email" class="w-full bg-black border border-gray-800 rounded-xl px-4 py-3 focus:border-orange-500 outline-none" placeholder="you@business.com">
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm text-gray-400 mb-2">Industry</label>
+                    <select class="w-full bg-black border border-gray-800 rounded-xl px-4 py-3 focus:border-orange-500 outline-none">
+                        <option>Plumber</option>
+                        <option>Electrician</option>
+                        <option>Dental</option>
+                        <option>Salon</option>
+                        <option>HVAC</option>
+                        <option>Real Estate</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-orange-500 to-red-500 py-4 rounded-xl font-bold text-lg">
+                    Book Free Demo
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-gradient-to-r from-orange-500 to-red-500 rounded-lg flex items-center justify-center">
+                    <i data-lucide="bot" class="w-4 h-4"></i>
+                </div>
+                <span class="font-bold">AutoAI Agency</span>
+            </div>
+            <p class="text-gray-500 text-sm">© 2026 AutoAI Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
