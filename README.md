@@ -22,6 +22,18 @@ Build and sell AI agents for specific industries.
 | Home Services | £79-199/mo | ✅ Ready |
 | Law Firms | £149-399/mo | ✅ Ready |
 | E-commerce | £79-149/mo | ✅ Ready |
+| Gym | £79-199/mo | ✅ Ready |
+| Recruitment | £129-299/mo | ✅ Ready |
+| Property Management | £99-299/mo | ✅ Ready |
+| Automation Consulting | £500-5000/project | ✅ Ready |
+
+---
+
+## Resources
+
+- `templates/agency-blueprint.md` - Full $100K/mo roadmap
+- `templates/20-agents.md` - 20 ready-to-deploy agents
+- `templates/outreach.md` - Cold outreach scripts
 
 ---
 
@@ -36,15 +48,8 @@ Build and sell AI agents for specific industries.
 
 ## How to Sell
 
-1. Pick ONE niche
-2. Find 50 businesses
-3. Send outreach
-4. Close at £79-299/mo
-
----
-
-## Files
-
-- `/templates/` - Agent templates
-- `/prompts/` - Master prompts
-- `/index.html` - Landing page
+1. Pick ONE niche (start with Home Services)
+2. Build 1 demo AI agent
+3. Find 50 businesses
+4. Send outreach
+5. Close at £79-299/mo
